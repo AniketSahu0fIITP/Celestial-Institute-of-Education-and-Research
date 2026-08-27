@@ -1,0 +1,6 @@
+{
+  "name": "CELESTIAL INSTITUTE OF EDUCATION AND RESEARCH",
+  "description": "Academic intelligence, syllabus matrix, and CBT testing engine for Celestial Institute of Education and Research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
